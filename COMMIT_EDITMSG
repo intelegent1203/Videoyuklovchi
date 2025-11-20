@@ -1,0 +1,9 @@
+Improve thumbnail retrieval with better error handling and caching
+
+Update the thumbnail route to fetch video metadata from storage, add explicit file existence checks, set cache control headers, and improve error logging for more robust thumbnail delivery.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 349a23d2-7b29-4f82-86fb-ee5dc91d921b
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: afc37c4e-a956-46fd-b239-4cfdcae7b563
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/66a56e8a-643b-4f42-bd3c-dcba35f7ee76/349a23d2-7b29-4f82-86fb-ee5dc91d921b/buaXkU7
